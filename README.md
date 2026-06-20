@@ -158,5 +158,3 @@ Dashboard (empty state):
 Add Task form:
 
 ![Add Task form](docs/add-task.png)
-
-Place the two screenshot files in `docs/` (names: `dashboard.png`, `add-task.png`) and commit & push to the repository to make them appear on GitHub.
