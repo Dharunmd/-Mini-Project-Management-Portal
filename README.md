@@ -148,3 +148,15 @@ Serve the `frontend/dist` folder with any static host, and run the backend with 
 ## License
 
 MIT
+
+## Screenshots
+
+Dashboard (empty state):
+
+![Dashboard empty state](docs/dashboard.png)
+
+Add Task form:
+
+![Add Task form](docs/add-task.png)
+
+Place the two screenshot files in `docs/` (names: `dashboard.png`, `add-task.png`) and commit & push to the repository to make them appear on GitHub.
